@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+
+    <!-- REGLA 1: Google Fonts para la fuente de todo el documento -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- REGLA 1: Aplicar fuente Roboto a todos los elementos mediante selector universal (*) -->
+    <!-- REGLA 2: body sin margen y con padding lateral del 20% -->
+    <!-- REGLA 3: h1 subrayado, color darkcyan y centrado -->
+    <h1>CSS Selectors</h1>
+
+    <p>A CSS selector selects the HTML element(s) you want to style.</p>
+    <!-- REGLA 5: elementos con clase "selectors" padding 5%, borde sólido darkcyan y esquinas redondeadas -->
+    <div class="selectors">
+        <!-- REGLA 7: h2 con clase "selector" color de fondo darkcyan, padding 1% y esquinas redondeadas -->
+        <h2>CSS Selectors</h2>
+        <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
+        <p>We can divide CSS selectors into five categories:</p>
+        <!-- REGLA 9: los <li> hijos directos de <ul> tendrán <a> sin subrayado -->
+        <ul>
+            <li><a href="https://www.w3schools.com/css/css_combinators.asp">Combinator selectors</a></li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_classes.asp">Pseudo-class selectors</a></li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_elements.asp">Pseudo-elements selectors</a></li>
+            <li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp">Attribute selectors</a></li>
+            <li>Simple selectors (select elements based on name, id, class)</li>
+        </ul>
+    </div>
+    <hr>
+
+    <!-- REGLA 4: elementos con clase "selector" tendrán color lightcyan -->
+    <!-- REGLA 7: h2 con clase "selector" color de fondo darkcyan, padding 1% y esquinas redondeadas -->
+    <!-- REGLA 8: todos los elementos <span> irán en mayúsculas, negrita y color darkcyan -->
+    <h2 class="selector">The CSS <span>element</span> Selector</h2>
+    <p>The element selector selects HTML elements based on the element <span>name</span> (body, p, h1, h5, a, div, etc.).</p>
+    <hr>
+
+    <!-- REGLA 4: elementos con clase "selector" tendrán color lightcyan -->
+    <!-- REGLA 7: h2 con clase "selector" color de fondo darkcyan, padding 1% y esquinas redondeadas -->
+    <!-- REGLA 8 aplicada aquí también -->
+    <h2 class="selector">The CSS <span>id</span> Selector</h2>
+    <p>The id selector uses the id attribute of an HTML element to select a specific element.</p>
+    <p>The id of an element is unique within a page, so the id selector is used to select one unique element!</p>
+    <p>To select an element with a specific id, write a hash <span>(#)</span> character, followed by the id of the element.</p>
+    <hr>
+
+    <!-- REGLA 4: elementos con clase "selector" tendrán color lightcyan -->
+    <!-- REGLA 7: h2 con clase "selector" color de fondo darkcyan, padding 1% y esquinas redondeadas -->
+    <!-- REGLA 8 aplicada -->
+    <h2 class="selector">The CSS <span>class</span> Selector</h2>
+    <p>The class selector selects HTML elements with a specific class attribute.</p>
+    <p>To select elements with a specific class, write a period <span>(.)</span> character, followed by the class name.</p>
+    <hr>
+
+    <!-- REGLA 6: elemento con id "universal" tendrá color lightgoldenrodyellow -->
+    <!-- REGLA 7: h2 con id "universal" color de fondo darkcyan, padding 1% y esquinas redondeadas -->
+    <!-- REGLA 8 aplicada -->
+    <h2 id="universal">The CSS <span>Universal</span> Selector</h2>
+    <p>The universal selector <span>(*)</span> selects all HTML elements on the page.</p>
+
+    <div>
+        <p>Use our <a href="https://www.w3schools.com/cssref/trysel.asp" target="_blank">CSS Selector Tester</a> to demonstrate the different selectors. </p>
+    </div>
+    <hr>
+
+    <div id="gallery">
+        <!-- REGLA 11: los div descendientes de #gallery tendrán width 100% -->
+        <div>
+            <!-- REGLA 10: h3 color de fondo, padding 0.5px y esquinas redondeadas -->
+            <h3>CSS Syntax</h3>
+            <!-- REGLA 12: img ancho 100%, borde sólido darkcyan, esquinas redondeadas -->
+            <img src="./resources/regla_css.jpg" alt="">
+        </div>
+        <div>
+            <!-- REGLA 10 aplicada -->
+            <h3>All CSS Simple Selectors</h3>
+            <!-- REGLA 12 aplicada -->
+            <img src="./resources/selectors.png" alt="">
+        </div>
+    </div>
+
+</body>
+
+</html>

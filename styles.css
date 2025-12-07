@@ -1,0 +1,62 @@
+/* REGLA 1: selector universal para cambiar la fuente de todo el documento */
+* {
+    font-family: "Roboto", sans-serif;
+}
+/* REGLA 2: body sin margen y padding 20% a derecha e izquierda */
+body {
+    margin: 0;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+/* REGLA 3: h1 subrayado, color darkcyan y centrado */
+h1 {
+    text-decoration: underline;
+    color: darkcyan;
+    text-align: center;
+}
+/* REGLA 4: elementos con clase "selector" tendrán color lightcyan */
+.selector {
+    color: lightcyan;
+}
+/* REGLA 5: elementos con clase "selectors" padding 5%, borde sólido darkcyan y esquinas redondeadas */
+.selectors {
+    padding: 5%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
+/* REGLA 6: elemento con id "universal" tendrá color lightgoldenrodyellow */
+#universal {
+    color: lightgoldenrodyellow;
+}
+/* REGLA 7: h2 con clase "selector" y h2 con id "universal" color de fondo darkcyan, padding 1% y esquinas redondeadas */
+h2.selector, h2#universal {
+    background-color: darkcyan;
+    padding: 1%;
+    border-radius: 5px;
+}
+/* REGLA 8: todos los <span> color darkcyan, negrita y mayúsculas */
+span {
+    color: darkcyan;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+/* REGLA 9: los elementos <li> que sean hijos directos de un <ul> tendrán text-decoration: none */
+ul > li a {
+    text-decoration: none;
+}
+/* REGLA 10: h3 color de fondo, padding 0.5px y esquinas redondeadas */
+h3 {
+    background-color: rgba(0, 139, 139, 0.529);
+    padding: 0.5px;
+    border-radius: 5px;
+}
+/* REGLA 11: los div que sean descendientes de #gallery tendrán width 100% */
+#gallery div {
+    width: 100%;
+}
+/* REGLA 12: los elementos img tendrán width 100%, border sólido darkcyan 1px y esquinas redondeadas */
+img {
+    width: 100%;
+    border: solid darkcyan 1px;
+    border-radius: 5px;
+}
